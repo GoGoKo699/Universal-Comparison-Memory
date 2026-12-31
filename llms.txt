@@ -1,0 +1,16 @@
+# Storing a reference for a later qubit comparison
+
+An exact memory law for comparing a later qubit with n identical unknown reference copies without false positives. Doubly logarithmic quantum dimension recovers the full 1/n order of the efficiency deficit.
+
+The result assumes pure independent copies, an exact zero on identical inputs and free classical records. It measures the dimension crossing the delay. Storing quantum information for later reconstruction of the whole reference is a different task.
+
+## Questions
+
+- [Which filter and late measurement attain the exact optimum?](science/comparison.md) Optimize the late click on each branch and exhibit one ordered filter attaining every prefix inequality.
+- [Why does each additional level halve the remaining exponent gap?](science/dimension.md) Iterate the weight inequalities to derive the fixed-dimension exponents and the growing-memory law.
+- [Which experiments or analytic limits are checked?](verification/README.md)
+- [How does this differ from earlier results?](references/related-work.md)
+- [Where are the primary sources?](references/bibliography.md)
+- [Which prerequisites lead to the proof?](learning/README.md) The 30 milestones are ordered by dependency.
+- [How do the textbook definitions translate?](learning/bridge.md)
+- [Where should I start?](README.md)
