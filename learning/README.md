@@ -195,6 +195,10 @@ Prerequisites — M27, M28 · [The dimension threshold](../science/dimension.md)
 Combine the terminal strictness, finite formula and growing threshold to distinguish
 levels from qubits and rates from exact optima.
 
+Apply this distinction to a [choice after storage](../science/late-choice.md).
+Use M25 to work backward from the last weight and explain why the largest one
+cannot vanish at fixed excess dimension. Then try the [two-copy example](bridge.md#one-filter-two-possible-uses).
+
 Prerequisites — M21, M24, M29 · [The dimension threshold](../science/dimension.md)
 
 [Proof route](../science/README.md) · [Main page](../README.md)

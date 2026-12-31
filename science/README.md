@@ -10,6 +10,8 @@ every branch and minimizes the efficiency over unknown directions.
    and exhibit one ordered filter attaining every prefix inequality.
 2. [The dimension threshold](dimension.md) — Iterate the weight inequalities to derive
    the fixed-dimension exponents and the growing-memory law.
+3. [A late choice between comparison and return](late-choice.md) — Keep a broad set
+   of amplitudes for recovery while controlling the last comparison weights.
 
 ## Scope
 
