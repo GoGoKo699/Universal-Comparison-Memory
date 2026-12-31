@@ -31,6 +31,17 @@ the feasible directions form a weighted subspace of lower total spin. A bound on
 prefixes of its projector is tight at once for an ordered Dicke filter. The resulting
 finite optimization determines how much each additional level helps.
 
+## Choosing how to use the reference after storage
+
+One encoder can leave two options open. Return the entire sample with fidelity tending
+to one, or test a later qubit without false positives and with efficiency deficit of
+order 1/n. **The number of levels above log₂ log₂ n must tend to infinity, however
+slowly.** A fixed number of extra levels fails even with unlimited classical storage.
+
+The [joint proof](science/late-choice.md) combines the comparison constraint on small
+filter weights with the whole-block return bound from
+[Quantum-Measurement-Retention](https://github.com/GoGoKo699/Quantum-Measurement-Retention).
+
 ## Reading routes
 
 - [Scientific overview](science/README.md) and [principal result](science/comparison.md)

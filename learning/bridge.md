@@ -34,4 +34,18 @@ unweighted direction is nonzero. Inverse square-root scaling of the direction ca
 the two terms exactly. The resulting efficiency is $`5/9`$, above keeping just one bare
 qubit, whose antisymmetric test gives $`1/2`$.
 
+## One filter, two possible uses
+
+Use Watrous §§2.2.2 and 2.3.1 for the distinction between an instrument and a
+later effect. With two reference copies take the Dicke amplitudes 2, 1, 0 divided
+by √5. Rotate the filter with uniform measure as in §§7.1.1 and 7.2.1 and record
+the rotation. The Kraus normalization contributes a further factor √3.
+
+For comparison, the two coordinates with one total excitation need the relative
+amplitudes 1 and −√2 in the click vector. Check that identical inputs cannot click.
+For return, embed the stored coordinates in the first two Dicke levels and undo the
+rotation. Keeping the relative phase is essential for both operations. Derive the
+orthogonal click probability 2/5 and the whole-block overlap 4/5, then check them
+against the [finite calculation](../verification/check_late_choice.py).
+
 [Learning map](README.md) · [Full argument](../science/comparison.md) · [Earlier work](../references/README.md)

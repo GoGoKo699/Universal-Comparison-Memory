@@ -8,6 +8,7 @@ The result assumes pure independent copies, an exact zero on identical inputs an
 
 - [Which filter and late measurement attain the exact optimum?](science/comparison.md) Optimize the late click on each branch and exhibit one ordered filter attaining every prefix inequality.
 - [Why does each additional level halve the remaining exponent gap?](science/dimension.md) Iterate the weight inequalities to derive the fixed-dimension exponents and the growing-memory law.
+- [What if whole-block return can be requested instead?](science/late-choice.md) For this late choice the excess over log₂ log₂ n must diverge. The proof covers arbitrary recovery channels and both criteria use the same stored sample.
 - [Which experiments or analytic limits are checked?](verification/README.md)
 - [How does this differ from earlier results?](references/related-work.md)
 - [Where are the primary sources?](references/bibliography.md)

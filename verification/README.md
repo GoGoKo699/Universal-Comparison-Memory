@@ -34,3 +34,29 @@ growth law require the analytic bounds.
 
 [Scientific overview](../science/README.md) · [Learning map](../learning/README.md)
 · [Main page](../README.md)
+
+## Late choice
+
+Run the [joint check](check_late_choice.py) with the same environment.
+
+```bash
+python3 verification/check_late_choice.py
+```
+
+```text
+two copies: F 0.800000, identical 0.000000, orthogonal 0.400000
+256 4 flat 6.890006 0.792971 ramp 3.258192 0.798577
+65536 16 flat 8.774292 0.879124 ramp 1.521320 0.926727
+4294967296 64 flat 9.363516 0.934773 ramp 1.107993 0.978956
+```
+
+The two-copy test integrates the squared amplitudes of both operations over
+rotations. Six Gauss nodes integrate these polynomials exactly in exact arithmetic.
+The absolute tolerance of 10⁻¹² allows for double-precision rounding.
+
+Each further row gives n, prefix length and two pairs of numbers. Each pair lists
+(n+1) times the comparison deficit and then return fidelity. Both filters have
+the same tail. One has constant prefix amplitudes and the other a linear slope.
+The script evaluates the factorial return matrix directly. The ceiling of 16 on
+the scaled deficit is a diagnostic for these examples. The
+[proof](../science/late-choice.md) supplies the asymptotic guarantees.
